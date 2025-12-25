@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vishal SANGALE | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h1>VISHAL SANGALE</h1>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<img src="vishal.jpg" alt="vishal.jpg" class="hero-photo">
+<h2>Aspring fullstack Developer</h2>
+<button onclick="scrollToSection('about')">About Me</button>
+</section>
+
+<section class="section" id="about">
+<h3>About Myself</h3>
+<p>Developer && Learner && Problem Solver
+I am a aspiring Java Full Stack Developer with a strong focus on backend development using Java,
+ Spring Boot, and SQL. I enjoy building efficient and scalable applications, continuously learning new technologies, and solving challenging problems. I aim to create impactful projects while constantly improving my programming and problem-solving skills.
+</p>
+</section>
+
+<section class="section" id="skills">
+<h3>Skills</h3>
+<div class="row">
+<div class="card"><h4>Frontend</h4><p>HTML, CSS, JAVASCRIPT</p></div>
+<div class="card"><h4>Programming Languages</h4><p>Java, C++, Python</p></div>
+<div class="card"><h4>Backend</h4><p>Spring Boot, SQL</p></div>
+</div>
+</section>
+
+<section class="section" id="education">
+<h3>Education</h3>
+<div class="row">
+<div class="card"><h4>BCA (2026)</h4><p>MIT ACSC, Alandi</p></div>
+<div class="card"><h4>12th</h4><p>New Arts, Commerce, Science College, Kharwandi Kasar, Ahilyanagar</p></div>
+<div class="card"><h4>10th</h4><p>Vasundhara Vidyalaya, Ashti, Beed</p></div>
+</div>
+</section>
+
+<section class="section" id="projects">
+<h3>Projects</h3>
+<div class="row">
+<div class="card project-card" onclick="openGitHub()">View My Projects</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h3>Contact Me</h3>
+<form class="contact-form" id="contactForm">
+<input id="name" type="text" placeholder="Your Name" required>
+<input id="email" type="email" placeholder="Your Email" required>
+<input id="phone" type="tel" placeholder="Contact Number" required>
+<textarea id="message" placeholder="Message (max 200 words)" required></textarea>
+<small id="count">0 / 200 words</small>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>© 2025 Vishal Sangale</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

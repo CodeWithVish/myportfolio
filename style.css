@@ -1,0 +1,23 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#141414;color:#fff}
+nav{position:fixed;top:0;width:100%;height:60px;background:#000c;display:flex;align-items:center;justify-content:space-between;padding:0 40px;z-index:1000}
+nav h1{color:#e50914}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{height:100vh;background:linear-gradient(to top,#141414,rgba(0,0,0,.4)),url("https://images.unsplash.com/photo-1518770660439-4636190af475");background-size:cover;background-position:center;display:flex;align-items:center;flex-direction:column;justify-content:center;text-align:center;padding:0 20px}
+.hero h2{font-size:48px;margin-bottom:10px}
+.hero p{color:#ccc;margin-bottom:20px}
+.hero button{background:#e50914;border:none;color:#fff;padding:12px 25px;font-size:16px;cursor:pointer}
+.hero-photo{width:150px;height:150px;border-radius:50%;border:3px solid #e50914;margin-bottom:20px}
+.section{padding:60px 20px}
+.row{display:flex;gap:15px;overflow-x:auto;flex-wrap:wrap}
+.card{min-width:250px;height:150px;background:#222;padding:15px;border-radius:5px;transition:.3s;display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:pointer;text-align:center}
+.card:hover{transform:scale(1.05);background:#333}
+.card a{text-decoration:none;color:#fff}
+.card a:hover{text-decoration:underline;color:#e50914}
+.project-card{background:#e50914;font-weight:bold;font-size:16px}
+.contact-form{max-width:500px;display:flex;flex-direction:column;gap:12px;margin:auto}
+.contact-form input,.contact-form textarea{background:#222;border:none;padding:12px;color:#fff;border-radius:4px}
+.contact-form textarea{resize:none;height:120px}
+.contact-form button{background:#e50914;border:none;color:#fff;padding:12px;font-size:16px;cursor:pointer}
+small{color:#aaa;font-size:12px}
+footer{text-align:center;padding:20px;color:#777;margin-top:40px}
